@@ -15,7 +15,9 @@ Founder at Peller Technologie. I build digital systems that connect software, st
 
 ## Project portfolio
 
-I am building a public collection of reproducible automation case studies. Each published demonstration will include its business objective, architecture, setup instructions, test results, and limitations.
+[**Automation Lab**](https://github.com/projet-max/automation-lab) — reproducible business automation case studies with architecture, setup instructions, test results and limitations.
+
+- [Support Inbox Triage](https://github.com/projet-max/automation-lab/tree/main/projects/support-inbox-triage) — synthetic email routing and human-reviewed FAQ draft, with seven tested JavaScript fixtures. n8n integration testing is pending.
 
 Private commercial projects remain private. Public demos use synthetic data and do not include production credentials or client information.
 
