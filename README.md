@@ -1,16 +1,31 @@
-## Hi there 👋
+# Max MESSEKODE
 
-<!--
-**projet-max/projet-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation • Full-Stack Development • API Integrations**
 
-Here are some ideas to get you started:
+Founder at Peller Technologie. I build digital systems that connect software, streamline repetitive work, and turn business requirements into practical products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+| AI & automation | Web & software |
+| --- | --- |
+| n8n workflows and AI-assisted operations | Full-stack web applications and SaaS |
+| Email, CRM and business process automation | Supabase, databases and backend services |
+| API integrations, webhooks and data pipelines | Product development and technical integration |
+| Human-reviewed AI agents | GitHub-based development and deployment |
+
+## Project portfolio
+
+I am building a public collection of reproducible automation case studies. Each published demonstration will include its business objective, architecture, setup instructions, test results, and limitations.
+
+Private commercial projects remain private. Public demos use synthetic data and do not include production credentials or client information.
+
+## Approach
+
+1. Understand the business problem and define measurable acceptance criteria.
+2. Build a focused prototype and test the critical paths.
+3. Document integrations, handling of errors, and deployment requirements.
+4. Deliver an understandable, maintainable solution.
+
+**Languages:** French · English-language documentation and collaboration with language assistance when needed.
+
+Open to freelance collaborations in AI automation, API integrations and web development.
